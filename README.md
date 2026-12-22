@@ -1,28 +1,20 @@
 <img src="banner.svg" alt="Yago Carvalho, estudante de Ciência da Computação" width="100%">
 
-Curso Ciência da Computação no UNIPÊ, em João Pessoa, e trabalho com e-commerce. Também coordeno os coroinhas da minha paróquia, e foi daí que nasceu o meu projeto principal.
+Curso Ciência da Computação no UNIPÊ, em João Pessoa, e trabalho com e-commerce. Também coordeno os coroinhas da minha paróquia. Meus projetos nascem de problemas que vejo de perto nesses lugares.
 
-## Servus
+## Projetos
 
-Montar a escala de coroinhas à mão é um quebra-cabeça: cada pessoa pode em dias diferentes, cada missa pede funções diferentes, e a divisão precisa ser justa. O Servus sugere a escala do mês inteiro e explica cada escolha. Quem revisa e publica é sempre a coordenação.
+### [Servus](https://github.com/yagocarvalhodev/servus)
 
-| | O que o sistema faz |
-|---|---|
-| **Escala** | Gera o mês respeitando as regras e depois troca pessoas para deixar a divisão mais justa |
-| **Calendário** | Traz nome, grau e cor litúrgica de cada missa |
-| **Regras** | A coordenação edita na tela, sem mexer no código |
-| **Acólitos** | Entram com o Google e informam a disponibilidade do mês |
-| **Coordenação** | Faz a chamada, tira relatórios em planilha e PDF e envia avisos por e-mail |
+Sugere a escala do mês inteiro dos coroinhas de uma paróquia, com divisão justa e uma explicação para cada escolha.
 
-### Decisões do projeto
+TypeScript, React, Fastify, Prisma e PostgreSQL
 
-- **Regra é dado, não `if`.** Cada paróquia tem as suas regras no banco.
-- **O motor é separado do resto.** Ele não depende do banco nem das telas, por isso dá para testá-lo sozinho.
-- **Cada paróquia só vê os próprios dados.** Toda consulta filtra pela paróquia.
+### [Central de E-commerce](https://github.com/yagocarvalhodev/central-ecommerce)
 
-**Feito com** TypeScript, React, Fastify, Prisma, PostgreSQL e Vitest.
+Calcula preços e reúne anúncios e compras de uma loja que vende na Shopee e no Mercado Livre.
 
-O código é privado. Posso mostrar o sistema funcionando com dados fictícios: é só me chamar.
+JavaScript, Firebase e API do Mercado Livre
 
 ## Como eu trabalho
 
