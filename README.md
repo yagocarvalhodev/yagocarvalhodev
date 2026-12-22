@@ -22,4 +22,4 @@ Vejo a IA como um facilitador: ela acelera o que é repetitivo e me ajuda a cheg
 
 É assim que vou aprendendo. Hoje meu foco de estudo é banco de dados e segurança.
 
-**Contato:** [LinkedIn](https://www.linkedin.com/in/yago-carvalho-7814742b6/)
+**Contato:** [Site pessoal](https://yagocarvalhodev.github.io/) · [LinkedIn](https://www.linkedin.com/in/yago-carvalho-7814742b6/)
