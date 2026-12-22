@@ -26,6 +26,8 @@ O código é privado. Posso mostrar o sistema funcionando com dados fictícios: 
 
 ## Como eu trabalho
 
-Escrevo os requisitos e as regras antes do código. Uso IA como apoio para programar, mas não entrego nada no automático: reviso o código, corrijo os erros e procuro entender cada parte. É assim que vou aprendendo. Hoje meu foco de estudo é banco de dados e segurança.
+Vejo a IA como um facilitador: ela acelera o que é repetitivo e me ajuda a chegar mais rápido a uma primeira versão. Quem responde pelo código sou eu. Por isso escrevo os requisitos e as regras antes, reviso o que ela gera, corrijo os erros e procuro entender cada parte.
+
+É assim que vou aprendendo. Hoje meu foco de estudo é banco de dados e segurança.
 
 **Contato:** [LinkedIn](https://www.linkedin.com/in/yago-carvalho-7814742b6/)
